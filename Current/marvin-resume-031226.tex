@@ -1,0 +1,89 @@
+% Preamble
+\documentclass[10pt, a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\usepackage{geometry}
+\geometry{a4paper, top=0.45in, bottom=0.45in, left=0.5in, right=0.5in}
+
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{1.1ex}{0.6ex}
+
+% Body
+\begin{document}
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\Huge \textbf{Marvin Minhaz}}\\[0.35em]
+		\textbf{Data Science \& Analytics \textbar\space SQL \& Python \textbar\space IBM Certified}\\[0.15em]
+		India \textbar\space +919954775505 \textbar\space \href{mailto:marvinminhaz@outlook.com}{marvinminhaz@outlook.com} \textbar\space \href{https://linkedin.com/in/marvinminhaz}{LinkedIn} \textbar\space \href{https://github.com/marvinminhaz}{GitHub}
+	\end{center}
+	
+	\section{Profile}
+	\noindent Analytics-focused graduate, Data Science student (M.Sc., pursuing) with hands-on skills in Python (Pandas, NumPy, Scikit-learn), SQL, and statistical analysis. Experienced in preparing and documenting datasets from multiple sources, and building cross-validated predictive models. Brings a structured approach to the full analytics lifecycle: formalizing business questions, selecting methods by their assumptions and trade-offs, and presenting results with clear visualizations.
+	
+	\section{Technical Skills}
+	\begin{itemize}[leftmargin=0in, label={}, topsep=0pt, partopsep=0pt, parsep=0pt, itemsep=1.5pt]
+		\item \textbf{Languages \& Libraries:} SQL, Python (Pandas, NumPy, Scikit-learn, Plotly Dash, Folium, Seaborn, Selenium).
+		\item \textbf{Tools \& Platforms:} Git/GitHub, JupyterLab, Linux (Bash/CLI), PyPI Packaging, and MS Office.
+		\item \textbf{Competencies:} Predictive \& Descriptive Modeling, Statistical Inference, Hypothesis Testing, Panel Data Analysis, Feature Engineering, Model Validation, Model Performance \& Error Analysis, ETL \& Data Pipelines, Data Quality \& Enrichment, Exploratory Data Analysis (EDA), Interactive Dashboards, and Technical Documentation.
+	\end{itemize}
+	
+	
+	\section{Projects}
+	\noindent\href{https://github.com/marvinminhaz/Solar-Curtailment-Project/}{\textbf{Solar Curtailment \& Grid Analytics Pipeline (2015-2026)}} \hfill
+	\begin{itemize}[leftmargin=0.15in, topsep=1pt, partopsep=0pt, parsep=0pt, itemsep=1.5pt]
+		
+		\item \textit{Modular ETL, Multi-Source Data Enrichment \& SQL Integration:} Engineered a reproducible, modular ETL pipeline across dedicated notebooks and external extractor modules (with idempotent checks and parameterized constants) to ingest NITI Aayog ICeD, NASA POWER APIs, and 140 CEA PDF reports (via Selenium and \texttt{pdfplumber}), standardizing keys and joining multiple SQLite tables into a 4,350-record panel dataset.
+		\item \textit{KPI Engineering \& Strategic Diagnostics:} Engineered 15 domain, physics, and 3-month rolling time-series features---including temperature-adjusted performance ratios, actual capacity utilization factor, solar penetration ratio, and curtailment proxies---quantifying 99,000 MU in cumulative top-10 state shortfalls and identifying Gujarat and Maharashtra as accounting for 61.5\% of that gap.
+		\item \textit{Formula \& Edge Case Documentation:} Documented mathematical formulations \& assumptions for various encoding, ratios, clipping behaviors, proxies and distributional skewness through out notebooks. 
+	\end{itemize}
+	\vspace{0.5em}
+	
+	\noindent\href{https://github.com/marvinminhaz/Trade_dependence_Economic_Stability_and_Democracy_Project}{\textbf{Trade, Economic Stability \& Democracy - Panel Data Analytics (1980-2024)}} \hfill
+	\begin{itemize}[leftmargin=0.15in, topsep=1pt, partopsep=0pt, parsep=0pt, itemsep=1.5pt]
+		\item Investigated \& documented empirical relationships between trade dependence, GDP volatility, inflation, and democratic institutions using multivariate panel data econometrics across 44 years of cleaned, enriched and multi-sourced global data, validating findings via statistical inference and hypothesis testing.
+	\end{itemize}
+	\vspace{0.5em}
+	
+	\noindent\href{https://github.com/marvinminhaz/IBM-Data-Science-Capstone-SpaceX/}{\textbf{SpaceX Falcon 9 Launch \& Cost Driver Analytics (IBM Capstone)}} \hfill
+	\begin{itemize}[leftmargin=0.15in, topsep=1pt, partopsep=0pt, parsep=0pt, itemsep=1.5pt]
+		\item \textit{Modular Data Pipeline \& SQL Analytics:} Built a reproducible, modular ETL workflow using reusable helper functions to ingest, clean, and document 101 mission records via API/CSV and SQLite, executing analytical SQL queries (subqueries, aggregations, rankings) and engineering binary landing labels (66.7\% baseline) plus 83 standardized features.
+		\item \textit{Predictive Modeling \& Validation:} Formalized first-stage reuse cost drivers (\$62M vs. \$165M+ launch pricing) and compared Logistic Regression, SVM, and Decision Tree classifiers via 10-fold Grid Search, validating model trade-offs to achieve 84.82\% CV accuracy and 83.33\% test accuracy.
+		\item \textit{Interactive Visualization \& Analytical Documentation:} Developed a modular Plotly Dash app with callback-driven filters alongside Folium maps to present model performance and documented empirical findings across payload mass, launch sites, and orbits (0\% success in 2010 to 90\% in 2019).
+	\end{itemize}
+	\vspace{0.5em}
+	
+	
+	\noindent\href{https://github.com/marvinminhaz/methodverse}{\textbf{Methodverse -- Python Built-in Methods Reference Engine}} \hfill
+	\begin{itemize}[leftmargin=0.15in, topsep=1pt, partopsep=0pt, parsep=0pt, itemsep=1.5pt]
+		\item Designed and published a lightweight Python reference engine for built-in methods on PyPI, maintaining version control and structured documentation from specification to release.
+	\end{itemize}
+	
+	\section{Education}
+	\noindent\textbf{Master of Science (Data Science)}\hfill Pursuing\\
+	\textit{Symbiosis International (Deemed University), SSODL} \vspace{0.5em}
+	
+	\noindent\textbf{Bachelor of Arts (Hons) - Political Science}\hfill 2023--2026\\
+	\textit{Indira Gandhi National Open University | Score: 68\%} \vspace{0.5em}
+	
+	
+	\section{Work Experience}
+	\noindent\textbf{Co-Founder} --- \textit{Puhor Foundation (Non-Profit Organization), Nagaon, Assam, India} \hfill 2020--2021
+	\begin{itemize}[leftmargin=0.15in, topsep=1pt, partopsep=0pt, parsep=0pt, itemsep=1.5pt]
+		\item Co-founded and scaled regional flood relief and COVID-19 response operations across multiple districts, analyzing operational data to optimize resource allocation and execution timelines across field teams.
+	\end{itemize}
+	
+	\section{Certifications}
+	\noindent\textbf{IBM:} Data Science Professional Certificate \textbar\space \textbf{University of Michigan:} Python for Everybody \textbar\space \textbf{Meta:} Version Control
+	
+\end{document}
